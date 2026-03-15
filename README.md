@@ -1,1 +1,1 @@
-# sholarship_project
+# scholarship_project
